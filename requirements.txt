@@ -1,0 +1,27 @@
+# === Web Framework & API ===
+fastapi
+uvicorn[standard]
+python-multipart
+
+# === Core AI & Deep Learning ===
+torch
+torchvision
+torchaudio
+tensorflow==2.15.0
+transformers
+
+# === Image Processing ===
+pillow
+opencv-python
+
+# === Data Science & Utilities ===
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+
+# === Optional Enhancements ===
+seaborn
+requests
+joblib

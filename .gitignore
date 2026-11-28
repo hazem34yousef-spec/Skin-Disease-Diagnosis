@@ -1,0 +1,46 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dataset and archives
+data/
+train/
+dataset/
+datasets/
+*.zip
+
+# Model weights (ignore all, except our main model)
+*.pth
+!models/best_model.pth
+*.pt
+*.h5
+*.hdf5
+*.ckpt
+*.onnx
+
+# Logs and temporary files
+logs/
+*.log
+temp/
+tmp/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Laravel / Node (frontend)
+vendor/
+node_modules/
